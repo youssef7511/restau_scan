@@ -1,0 +1,7 @@
+[build]
+  base = "menu-pdf-qr-generator"
+  command = "npm ci && npm run generate"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "20"
